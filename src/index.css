@@ -1,0 +1,9 @@
+body { font-family: system-ui, sans-serif; margin: 0; }
+main { max-width: 760px; margin: 2rem auto; padding: 0 1rem; }
+header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+nav button { margin-left: .4rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border-bottom: 1px solid #ccc; padding: .4rem; text-align: left; }
+.caja { border: 1px solid #ccc; border-radius: 8px; padding: .5rem 1rem; margin-top: 1rem; }
+.error { color: #b00020; }
+.PROCESSED { color: #1a7f37; } .REJECTED { color: #b00020; } .PENDING { color: #9a6700; }
