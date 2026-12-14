@@ -1,0 +1,6 @@
+window.__CONFIG__ = {
+  TENANT_ID: "${TENANT_ID}",
+  SPA_CLIENT_ID: "${SPA_CLIENT_ID}",
+  API_CLIENT_ID: "${API_CLIENT_ID}",
+  BFF_URL: "${BFF_URL}"
+};
